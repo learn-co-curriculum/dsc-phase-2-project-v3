@@ -1,7 +1,7 @@
-bom.movie_gross.csv.gz  
-rt.movie_info.tsv.gz  
-tmdb.movies.csv.gz
-im.db.zip               
-rt.reviews.tsv.gz     
-tn.movie_budgets.csv.gz
+*.bom.movie_gross.csv.gz  
+*.rt.movie_info.tsv.gz  
+*.tmdb.movies.csv.gz
+*.im.db.zip               
+*.rt.reviews.tsv.gz     
+*.tn.movie_budgets.csv.gz
 
